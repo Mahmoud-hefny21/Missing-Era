@@ -2,7 +2,11 @@ import { Login } from "@/features/auth/components/login";
 import { Logo } from "@/components/layout/logo";
 import { panel, kicker } from "@/components/ui/styles";
 import { Toggle } from "@/components/providers/theme";
-export default function Page() {
+import { current } from "@/features/auth/server/require-user";
+import { redirect } from "next/navigation";
+export default async function Page() {
+  // Already signed in: skip the form instead of making it look like a sign-out.
+  if (await current()) redirect("/admin");
   return (
     <main
       id="main"

@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
-import { getSession, signOut } from "next-auth/react";
+import { signOut } from "next-auth/react";
 import {
   LayoutDashboard,
   Mail,
@@ -44,9 +44,15 @@ export function AdminShell({
     function renew() {
       if (Date.now() < next || document.hidden) return;
       next = Date.now() + 300000;
-      void getSession({ broadcast: false }).then((session) => {
-        if (!session) window.location.replace("/admin/login");
-      });
+      // getSession() returns null on network errors too, which signed people out when the app
+      // reopened or a deploy was rolling out. Only a real "no session" answer goes to login.
+      void fetch("/api/auth/session", { cache: "no-store" })
+        .then((r) => (r.ok ? r.json() : undefined))
+        .then((session) => {
+          if (session === null || (session && !session.user))
+            window.location.replace("/admin/login");
+        })
+        .catch(() => {});
     }
     renew();
     const events = ["pointerdown", "keydown", "focus", "scroll"];
