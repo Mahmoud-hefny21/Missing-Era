@@ -8,6 +8,7 @@ const GeistSans = localFont({
 });
 import { headers } from "next/headers";
 import { Theme } from "@/components/providers/theme";
+import { Gestures } from "@/components/layout/gestures";
 import { env } from "@/lib/env/server-env";
 import { brand } from "@/config/media";
 export const metadata = {
@@ -46,6 +47,7 @@ export default async function Root({
             Skip to content
           </a>
           {children}
+          <Gestures />
         </Theme>
       </body>
     </html>
