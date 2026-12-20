@@ -5,14 +5,15 @@ const messages = {
   401: [
     "Please sign in to continue.",
     "This area is available to authorized team members.",
-    "Go to Admin Login",
-    "/admin/login",
+    // No admin links here: this page ships with every public page.
+    "",
+    "/",
   ],
   403: [
     "You don’t have access to this page.",
     "Your account does not have permission to view this area.",
-    "Return to Dashboard",
-    "/admin",
+    "",
+    "/",
   ],
   404: [
     "This page doesn’t exist.",

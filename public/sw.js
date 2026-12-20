@@ -30,7 +30,12 @@ self.addEventListener("activate", (event) => {
 });
 
 function store(request, response) {
-  if (response.ok && response.type === "basic") {
+  if (
+    response.ok &&
+    response.type === "basic" &&
+    // The proxy marks signed-in pages, which may hold staff-only links.
+    response.headers.get("x-offline") !== "skip"
+  ) {
     const copy = response.clone();
     caches.open(CACHE).then((cache) => cache.put(request, copy));
   }

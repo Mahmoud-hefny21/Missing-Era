@@ -35,6 +35,9 @@ export function proxy(req: NextRequest) {
     res.headers.set("x-qa-run", process.env.QA_SCHEMA);
   res.headers.set("Content-Security-Policy", policy);
   res.headers.set("X-Frame-Options", "DENY");
+  // Signed-in pages may carry staff-only links, so the service worker must not keep them offline.
+  if (req.cookies.getAll().some((c) => c.name.includes("authjs.session-token")))
+    res.headers.set("x-offline", "skip");
   if (
     req.nextUrl.pathname.startsWith("/admin") ||
     req.nextUrl.pathname.startsWith("/api/")
