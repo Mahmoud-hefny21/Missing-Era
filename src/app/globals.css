@@ -66,6 +66,10 @@
   --color-ink: var(--ink);
 }
 @layer base {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
   body {
     background: var(--background);
     color: var(--foreground);

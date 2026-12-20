@@ -1,6 +1,6 @@
 // Offline support for public pages. Admin, API, non-GET and cross-origin requests always use the network.
-// shortcut: hashed /_next/static files from older deploys stay cached until CACHE is renamed; bump it if storage grows.
-const CACHE = "missing-era-v1";
+// The page registers this file with ?v=<deploy>, so each deploy gets its own cache and activate deletes the old ones.
+const CACHE = "missing-era-" + (new URL(self.location).searchParams.get("v") || "1");
 const OFFLINE = "/offline";
 
 // The offline page must hydrate without the network, so its build files are cached with it.

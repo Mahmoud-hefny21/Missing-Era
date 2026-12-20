@@ -34,7 +34,8 @@ export default async function Root({
       <body>
         {process.env.NODE_ENV === "production" && (
           <script nonce={nonce}>
-            {`navigator.serviceWorker?.register("/sw.js",{updateViaCache:"none"})`}
+            {/* A new URL per deploy installs a fresh worker that drops the old caches. */}
+            {`navigator.serviceWorker?.register("/sw.js?v=${process.env.VERCEL_GIT_COMMIT_SHA ?? "1"}",{updateViaCache:"none"})`}
           </script>
         )}
         <Theme nonce={nonce}>
