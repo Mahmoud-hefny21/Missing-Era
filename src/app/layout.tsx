@@ -23,6 +23,9 @@ export const viewport = {
     { media: "(prefers-color-scheme: dark)", color: "#06111f" },
     { media: "(prefers-color-scheme: light)", color: "#f1f6fc" },
   ],
+  // App-like feel on phones: no pinch or input-focus zoom (owner's request).
+  maximumScale: 1,
+  userScalable: false,
 };
 export default async function Root({
   children,

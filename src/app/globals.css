@@ -69,8 +69,26 @@
   html {
     /* Turns off the browser's own pull-to-refresh so only ours shows. */
     overscroll-behavior-y: contain;
+    /* iOS ignores userScalable=false, so pinch and double-tap zoom are blocked here too. */
+    touch-action: pan-x pan-y;
     scrollbar-width: thin;
     scrollbar-color: var(--border) transparent;
+  }
+  /* Touch screens: no selecting or long-press menus, except where people type. */
+  @media (pointer: coarse) {
+    body {
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+    }
+    input,
+    textarea,
+    select,
+    [contenteditable="true"] {
+      user-select: text;
+      -webkit-user-select: text;
+      -webkit-touch-callout: default;
+    }
   }
   body {
     background: var(--background);
