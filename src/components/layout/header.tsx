@@ -24,7 +24,13 @@ const navIcons: Record<string, typeof House> = {
   "/contact": Mail,
 };
 
-export function Header({ label }: { label: string }) {
+export function Header({
+  label,
+  admin,
+}: {
+  label: string;
+  admin: { desktop?: React.ReactNode; mobile?: React.ReactNode };
+}) {
   const path = usePathname();
   const entries = Object.entries(links);
   return (
@@ -46,6 +52,7 @@ export function Header({ label }: { label: string }) {
         </nav>
         <div className="flex items-center gap-2 sm:gap-3">
           <Toggle />
+          {admin.desktop}
           <div className="hidden lg:block">
             <Link prefetch={false} className={primary} href="/contact">
               {label}
@@ -84,6 +91,7 @@ export function Header({ label }: { label: string }) {
                   );
                 })}
               </nav>
+              {admin.mobile}
               <div className="mt-auto pt-5">
                 <div className="relative overflow-hidden rounded-2xl border border-brand/25 bg-linear-to-br from-white via-[#f3f9ff] to-[#e4f2ff] p-4 shadow-sm shadow-sky-950/5 dark:from-signal/12 dark:via-brand/6 dark:to-transparent dark:shadow-none">
                   <div

@@ -1,13 +1,11 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { useRouter } from "next/navigation";
 import { RefreshCw } from "lucide-react";
 
 const TRIGGER = 70;
 
-// Pull-to-refresh on touch screens (browser and installed PWA) and Ctrl+Alt+A to open Admin.
+// Pull-to-refresh on touch screens (browser and installed PWA).
 export function Gestures() {
-  const router = useRouter();
   const [pull, setPull] = useState(0);
   const [busy, setBusy] = useState(false);
   const start = useRef<number | null>(null);
@@ -37,27 +35,18 @@ export function Gestures() {
       } else setPull(0);
       distance.current = 0;
     };
-    // e.code keeps the shortcut working on non-English keyboard layouts.
-    const key = (e: KeyboardEvent) => {
-      if (e.ctrlKey && e.altKey && e.code === "KeyA") {
-        e.preventDefault();
-        router.push("/admin");
-      }
-    };
     const opts = { passive: true };
     window.addEventListener("touchstart", down, opts);
     window.addEventListener("touchmove", move, opts);
     window.addEventListener("touchend", up);
     window.addEventListener("touchcancel", up);
-    window.addEventListener("keydown", key);
     return () => {
       window.removeEventListener("touchstart", down);
       window.removeEventListener("touchmove", move);
       window.removeEventListener("touchend", up);
       window.removeEventListener("touchcancel", up);
-      window.removeEventListener("keydown", key);
     };
-  }, [router]);
+  }, []);
 
   const shown = busy ? TRIGGER : pull;
   return (
