@@ -67,8 +67,8 @@
 }
 @layer base {
   html {
-    /* Turns off the browser's own pull-to-refresh and bounce so only ours shows. */
-    overscroll-behavior-y: none;
+    /* Turns off the browser's own pull-to-refresh so only ours shows. */
+    overscroll-behavior-y: contain;
     scrollbar-width: thin;
     scrollbar-color: var(--border) transparent;
   }

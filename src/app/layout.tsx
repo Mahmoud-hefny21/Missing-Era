@@ -46,7 +46,8 @@ export default async function Root({
           >
             Skip to content
           </a>
-          <Gestures>{children}</Gestures>
+          {children}
+          <Gestures />
         </Theme>
       </body>
     </html>
