@@ -17,3 +17,6 @@ docs/SECURITY-TESTS.md
 docs/STAGING-SECURITY.md
 docs/RELEASE-READINESS.md
 docs/ADMIN-ACCOUNTS.md
+
+.vercel
+.env*
