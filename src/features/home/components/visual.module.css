@@ -1,0 +1,29 @@
+.art {
+  mask-image: radial-gradient(
+    ellipse 55% 63% at 44% 50%,
+    #000 58%,
+    transparent 81%
+  );
+  width: 123%;
+  max-width: none;
+  margin-left: -4%;
+  mix-blend-mode: screen;
+}
+:global(.light) .art {
+  filter: invert(1) hue-rotate(180deg) saturate(1.6);
+  mix-blend-mode: multiply;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .float {
+    animation: drift 8s ease-in-out infinite;
+  }
+}
+@keyframes drift {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}

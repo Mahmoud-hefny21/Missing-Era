@@ -1,0 +1,148 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  SUPER_ADMIN
+  CONTENT_MANAGER
+  SALES_MANAGER
+}
+
+model User {
+  id           String   @id @default(cuid())
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  name         String
+  username     String   @unique
+  deletedAt DateTime?
+  lastLoginAt DateTime?
+  // PostgreSQL initializes MFA state. The runtime cannot insert these columns.
+  recoveryHashes String[] @default(dbgenerated("ARRAY[]::text[]"))
+  sessions AdminSession[]
+  passwordHash String
+  role         Role
+  isActive     Boolean  @default(true)
+  version      Int      @default(0)
+  factor       String?
+  lastStep     Int      @default(dbgenerated("-1"))
+}
+
+model AdminSession {
+  digest String @id
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  version Int
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model Project {
+  id                 String   @id @default(cuid())
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+  sortOrder          Int      @default(0)
+  title              String
+  slug               String   @unique
+  shortDescription   String
+  category           String
+  coverImageUrl      String   @default("")
+  cloudinaryPublicId String   @default("")
+  technologies       String[]
+  liveUrl            String
+  isFeatured         Boolean
+  isPublished        Boolean
+
+  @@index([isPublished, isFeatured, sortOrder])
+}
+
+model Service {
+  id               String   @id @default(cuid())
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+  sortOrder        Int      @default(0)
+  title            String
+  slug             String   @unique
+  shortDescription String
+  description      String
+  deliverables     String[]
+  iconKey          String
+  isActive         Boolean
+}
+
+model Founder {
+  id                 String   @id @default(cuid())
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+  sortOrder          Int      @default(0)
+  title              String
+  name               String
+  bio                String
+  focusAreas         String[]
+  photoUrl           String   @default("")
+  cloudinaryPublicId String   @default("")
+  linkedinUrl        String
+  githubUrl          String
+  isVisible          Boolean
+}
+
+model Inquiry {
+  id                     String    @id @default(cuid())
+  createdAt              DateTime  @default(now())
+  updatedAt              DateTime  @updatedAt
+  requestId              String    @unique
+  fullName               String
+  email                  String
+  phone                  String
+  company                String
+  service                String
+  budgetRange            String
+  timeline               String
+  projectDescription     String
+  notes                  String
+  preferredContactMethod String
+  preferredMeetingAt     DateTime?
+  timezone               String
+  confirmedMeetingAt     DateTime?
+  status                 String    @default("New")
+  adminNotes             String    @default("")
+  consentAt              DateTime  @default(now())
+
+  @@index([status, createdAt])
+  @@index([createdAt,id])
+}
+
+model SiteSetting {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  value     Json
+  updatedAt DateTime @updatedAt
+}
+
+model ActivityLog {
+  id         String   @id @default(cuid())
+  userId     String?
+  action     String
+  entityType String
+  entityId   String?
+  createdAt  DateTime @default(now())
+  metadata   Json?
+
+  @@index([createdAt])
+  @@index([entityType,entityId,createdAt])
+}
+
+model Bucket {
+  key     String   @id
+  hits    Int
+  expires DateTime
+
+  @@index([expires])
+}

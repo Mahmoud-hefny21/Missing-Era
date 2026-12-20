@@ -1,0 +1,52 @@
+import "./globals.css";
+import localFont from "next/font/local";
+const GeistSans = localFont({
+  src: "./fonts/geist-latin.woff2",
+  weight: "400 700",
+  display: "swap",
+  fallback: ["GeistExtended", "Arial", "sans-serif"],
+});
+import { headers } from "next/headers";
+import { Theme } from "@/components/providers/theme";
+import { env } from "@/lib/env/server-env";
+import { brand } from "@/config/media";
+export const metadata = {
+  metadataBase: new URL(env.NEXT_PUBLIC_SITE_URL),
+  title: "MISSING ERA",
+  // An explicit icons field replaces the apple-icon file convention, so it is listed here.
+  icons: { icon: brand("icon-96"), apple: "/apple-icon.png" },
+  appleWebApp: { title: "MISSING ERA" },
+};
+export const viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: dark)", color: "#06111f" },
+    { media: "(prefers-color-scheme: light)", color: "#f1f6fc" },
+  ],
+};
+export default async function Root({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  const nonce = (await headers()).get("x-nonce") ?? undefined;
+  return (
+    <html lang="en" suppressHydrationWarning className={GeistSans.className}>
+      <body>
+        {process.env.NODE_ENV === "production" && (
+          <script nonce={nonce}>
+            {`navigator.serviceWorker?.register("/sw.js",{updateViaCache:"none"})`}
+          </script>
+        )}
+        <Theme nonce={nonce}>
+          <a
+            href="#main"
+            className="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:bg-base"
+          >
+            Skip to content
+          </a>
+          {children}
+        </Theme>
+      </body>
+    </html>
+  );
+}

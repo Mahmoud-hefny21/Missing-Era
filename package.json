@@ -1,0 +1,61 @@
+{
+  "name": "missing-era",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -p 1515",
+    "start": "next start -p 1515",
+    "build": "prisma generate && next build --webpack",
+    "lint": "eslint src prisma tests",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/unit tests/integration",
+    "test:e2e": "playwright test",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate deploy",
+    "db:seed": "tsx prisma/seed.ts",
+    "admin:enroll": "tsx prisma/enroll.ts",
+    "db:bootstrap": "tsx prisma/bootstrap.ts"
+  },
+  "dependencies": {
+    "@node-rs/argon2": "^2.2.2",
+    "@prisma/client": "^6.19.3",
+    "cloudinary": "^2.12.0",
+    "dotenv": "^18.0.10",
+    "lucide-react": "^1.94.0",
+    "luxon": "^3.7.2",
+    "next": "^16.5.3",
+    "next-auth": "^5.0.0-beta.32",
+    "next-themes": "^0.4.6",
+    "otpauth": "9.6.0",
+    "prisma": "^6.19.3",
+    "qrcode": "1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "resend": "^6.50.0",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "jsqr": "1.4.0",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "deepmerge-ts": "8.0.2",
+    "effect": "3.22.6"
+  }
+}

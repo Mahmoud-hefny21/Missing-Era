@@ -1,0 +1,148 @@
+{
+  "services": [
+    {
+      "id": "catalog0",
+      "title": "Full-Stack Development",
+      "sortOrder": 0,
+      "deliverables": [
+        "Business websites and web applications.",
+        "Frontend and backend development.",
+        "APIs and integrations.",
+        "Authentication and user management.",
+        "Admin dashboards.",
+        "Database design.",
+        "Responsive interfaces."
+      ],
+      "isActive": true,
+      "slug": "full-stack-development",
+      "iconKey": "Code",
+      "shortDescription": "Responsive websites, APIs and applications.",
+      "description": "Bring customer journeys and internal tools together with a web application built around your workflow."
+    },
+    {
+      "id": "catalog1",
+      "title": "Software Testing & Quality Assurance",
+      "sortOrder": 1,
+      "deliverables": [
+        "Functional testing.",
+        "Regression testing.",
+        "UI testing.",
+        "API testing.",
+        "Cross-browser and responsive testing.",
+        "Test planning and test-case design.",
+        "Automated testing.",
+        "Defect reporting and quality reviews."
+      ],
+      "isActive": true,
+      "slug": "software-testing",
+      "iconKey": "Testing",
+      "shortDescription": "Manual and automated quality checks.",
+      "description": "Catch problems before release with a test plan that covers your most important user journeys."
+    },
+    {
+      "id": "catalog2",
+      "title": "Application Security",
+      "sortOrder": 2,
+      "deliverables": [
+        "Secure coding practices.",
+        "Authentication and authorization reviews.",
+        "Input validation and common web-risk checks.",
+        "Dependency and configuration reviews.",
+        "Application-level security assessments within the team's competence.",
+        "Remediation guidance."
+      ],
+      "isActive": true,
+      "slug": "application-security",
+      "iconKey": "Shield",
+      "shortDescription": "Secure design and code reviews.",
+      "description": "Identify risks in how your application handles access and data, then prioritize fixes."
+    },
+    {
+      "id": "catalog3",
+      "title": "AI Solutions",
+      "sortOrder": 3,
+      "deliverables": [
+        "AI assistants and chatbots.",
+        "AI agents and workflow automation.",
+        "LLM/API integrations.",
+        "Document Q&A and intelligent search.",
+        "AI features embedded in web applications.",
+        "AI evaluation and quality checks."
+      ],
+      "isActive": true,
+      "slug": "ai-solutions",
+      "iconKey": "AI",
+      "shortDescription": "Assistants, search and automation.",
+      "description": "Help people find answers in documents and spend less time on repetitive work."
+    },
+    {
+      "id": "catalog4",
+      "title": "Custom Business Systems",
+      "sortOrder": 4,
+      "deliverables": [
+        "ERP-style management systems.",
+        "HR and employee management systems.",
+        "Learning Management Systems.",
+        "POS systems.",
+        "Inventory and order management.",
+        "Booking and workflow systems."
+      ],
+      "isActive": true,
+      "slug": "custom-business-systems",
+      "iconKey": "Systems",
+      "shortDescription": "Tools for everyday operations.",
+      "description": "Replace scattered spreadsheets with one place to manage orders, staff or inventory."
+    }
+  ],
+  "founders": [
+    {
+      "id": "founder0",
+      "name": "Mahmoud Mohamed Hefny",
+      "title": "Founder & Chief Executive Officer (CEO)",
+      "linkedinUrl": "https://www.linkedin.com/in/mahmoud-hefny-1264763b0/",
+      "focusAreas": [
+        "Company leadership and business strategy.",
+        "Software engineering and development.",
+        "Cybersecurity and application security.",
+        "Technical direction and delivery oversight."
+      ],
+      "githubUrl": "",
+      "bio": "",
+      "sortOrder": 0,
+      "isVisible": true
+    },
+    {
+      "id": "founder1",
+      "name": "Rozan Tarek",
+      "title": "Co-Founder & Chief Product Officer (CPO)",
+      "linkedinUrl": "https://www.linkedin.com/in/rozan-tarek/",
+      "focusAreas": [
+        "Product direction and product design.",
+        "UI/UX design.",
+        "Software quality and QA.",
+        "AI solutions.",
+        "Software development."
+      ],
+      "githubUrl": "",
+      "bio": "",
+      "sortOrder": 1,
+      "isVisible": true
+    },
+    {
+      "id": "founder2",
+      "name": "Ismail Sayed",
+      "title": "Co-Founder & Chief Business Development Officer (CBDO)",
+      "linkedinUrl": "https://www.linkedin.com/in/ismail-sayed-22078732b/",
+      "focusAreas": [
+        "Business development.",
+        "Client relationships and deals.",
+        "Sales opportunities and partnerships.",
+        "Software development."
+      ],
+      "githubUrl": "",
+      "bio": "",
+      "sortOrder": 2,
+      "isVisible": true
+    }
+  ]
+}

@@ -1,0 +1,1466 @@
+{
+  "before": {
+    "bundle": 384225,
+    "pages": [
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 208200,
+        "LCP": 320,
+        "CLS": 0.000026670772409408773,
+        "INP": 24,
+        "requests": 24,
+        "duplicates": 0,
+        "rsc": 4,
+        "bytes": 338300,
+        "media": [
+          [
+            "image/webp",
+            18183
+          ],
+          [
+            "font/woff2",
+            70065
+          ],
+          [
+            "image/webp",
+            6661
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 208200,
+        "LCP": 420,
+        "CLS": 0.000026670772409408773,
+        "INP": 24,
+        "requests": 24,
+        "duplicates": 0,
+        "rsc": 4,
+        "bytes": 338271,
+        "media": [
+          [
+            "image/webp",
+            18183
+          ],
+          [
+            "font/woff2",
+            70065
+          ],
+          [
+            "image/webp",
+            6661
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 208200,
+        "LCP": 252,
+        "CLS": 0.000026670772409408773,
+        "INP": 24,
+        "requests": 24,
+        "duplicates": 0,
+        "rsc": 4,
+        "bytes": 339060,
+        "media": [
+          [
+            "image/webp",
+            18183
+          ],
+          [
+            "font/woff2",
+            70065
+          ],
+          [
+            "image/webp",
+            6661
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 1440,
+        "gzip": 208200,
+        "LCP": 312,
+        "CLS": 0.000004610449109147026,
+        "INP": 32,
+        "requests": 28,
+        "duplicates": 0,
+        "rsc": 8,
+        "bytes": 344667,
+        "media": [
+          [
+            "image/webp",
+            18183
+          ],
+          [
+            "font/woff2",
+            70065
+          ],
+          [
+            "image/webp",
+            6661
+          ]
+        ]
+      },
+      {
+        "route": "/contact",
+        "width": 390,
+        "gzip": 238973,
+        "LCP": 248,
+        "CLS": 0.01727530060493484,
+        "INP": 24,
+        "requests": 22,
+        "duplicates": 0,
+        "rsc": 2,
+        "bytes": 342269,
+        "media": [
+          [
+            "font/woff2",
+            70065
+          ],
+          [
+            "image/webp",
+            6661
+          ]
+        ]
+      },
+      {
+        "route": "/about",
+        "width": 390,
+        "gzip": 158037,
+        "LCP": 620,
+        "CLS": 0.002433265642383185,
+        "INP": 16,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 2,
+        "bytes": 263190,
+        "media": [
+          [
+            "font/woff2",
+            70065
+          ],
+          [
+            "image/webp",
+            6661
+          ]
+        ]
+      },
+      {
+        "route": "/services",
+        "width": 390,
+        "gzip": 209554,
+        "LCP": 416,
+        "CLS": 0.005150311779839479,
+        "INP": 24,
+        "requests": 24,
+        "duplicates": 0,
+        "rsc": 5,
+        "bytes": 321723,
+        "media": [
+          [
+            "font/woff2",
+            70065
+          ],
+          [
+            "image/webp",
+            6661
+          ]
+        ]
+      },
+      {
+        "route": "/projects",
+        "width": 390,
+        "gzip": 158037,
+        "LCP": 436,
+        "CLS": 0.005130969882390337,
+        "INP": 24,
+        "requests": 21,
+        "duplicates": 0,
+        "rsc": 4,
+        "bytes": 262034,
+        "media": [
+          [
+            "font/woff2",
+            70065
+          ],
+          [
+            "image/webp",
+            6661
+          ]
+        ]
+      },
+      {
+        "route": "/privacy",
+        "width": 390,
+        "gzip": 208375,
+        "LCP": 416,
+        "CLS": 0.0009325354451419793,
+        "INP": 24,
+        "requests": 21,
+        "duplicates": 0,
+        "rsc": 2,
+        "bytes": 310418,
+        "media": [
+          [
+            "font/woff2",
+            70065
+          ],
+          [
+            "image/webp",
+            6661
+          ]
+        ]
+      },
+      {
+        "route": "/terms",
+        "width": 390,
+        "gzip": 208375,
+        "LCP": 632,
+        "CLS": 0.017817271994695644,
+        "INP": 16,
+        "requests": 21,
+        "duplicates": 0,
+        "rsc": 2,
+        "bytes": 310278,
+        "media": [
+          [
+            "font/woff2",
+            70065
+          ],
+          [
+            "image/webp",
+            6661
+          ]
+        ]
+      },
+      {
+        "route": "/admin/login",
+        "width": 390,
+        "gzip": 211387,
+        "LCP": 52,
+        "CLS": 0,
+        "INP": 16,
+        "requests": 21,
+        "duplicates": 0,
+        "rsc": 2,
+        "bytes": 311982,
+        "media": [
+          [
+            "font/woff2",
+            70065
+          ],
+          [
+            "image/webp",
+            6661
+          ]
+        ]
+      }
+    ],
+    "server": [
+      [
+        "/",
+        2824,
+        347,
+        340,
+        177,
+        337,
+        333
+      ],
+      [
+        "/about",
+        486,
+        495,
+        343,
+        340,
+        334,
+        337
+      ],
+      [
+        "/services",
+        181,
+        174,
+        178,
+        173,
+        176,
+        174
+      ],
+      [
+        "/projects",
+        340,
+        335,
+        330,
+        337,
+        324,
+        363
+      ],
+      [
+        "/contact",
+        185,
+        176,
+        173,
+        170,
+        175,
+        170
+      ],
+      [
+        "/privacy",
+        336,
+        334,
+        334,
+        333,
+        355,
+        342
+      ],
+      [
+        "/terms",
+        337,
+        337,
+        339,
+        334,
+        334,
+        333
+      ],
+      [
+        "/admin/login",
+        9,
+        7,
+        6,
+        11,
+        7,
+        12
+      ]
+    ],
+    "lighthouse": [
+      {
+        "score": 99,
+        "largest-contentful-paint": 2166.358,
+        "first-contentful-paint": 919.5719999999999,
+        "total-blocking-time": 12,
+        "cumulative-layout-shift": 0.00002886480701961145,
+        "speed-index": 1058.8427180053473,
+        "total-byte-weight": 342442
+      },
+      {
+        "score": 100,
+        "largest-contentful-paint": 1432.9602,
+        "first-contentful-paint": 907.9602,
+        "total-blocking-time": 33.5,
+        "cumulative-layout-shift": 0.00002886480701961145,
+        "speed-index": 1188.6898946044378,
+        "total-byte-weight": 342474
+      },
+      {
+        "score": 100,
+        "largest-contentful-paint": 1361.2283000000002,
+        "first-contentful-paint": 911.2283,
+        "total-blocking-time": 52.385850000000005,
+        "cumulative-layout-shift": 0.00002886480701961145,
+        "speed-index": 911.2283,
+        "total-byte-weight": 342444
+      }
+    ]
+  },
+  "final": {
+    "bundle": 342466,
+    "pages": [
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 160798,
+        "LCP": 124,
+        "CLS": 0.000026670772409408773,
+        "INP": 16,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 239245,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 160798,
+        "LCP": 92,
+        "CLS": 0.000026670772409408773,
+        "INP": 32,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 239246,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 160798,
+        "LCP": 84,
+        "CLS": 0.000026670772409408773,
+        "INP": 24,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 239245,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 1440,
+        "gzip": 160798,
+        "LCP": 140,
+        "CLS": 0.000004414259785353535,
+        "INP": 32,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 239503,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            3077
+          ]
+        ]
+      },
+      {
+        "route": "/contact",
+        "width": 390,
+        "gzip": 164713,
+        "LCP": 112,
+        "CLS": 0.01727530060493484,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 220328,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/about",
+        "width": 390,
+        "gzip": 162629,
+        "LCP": 84,
+        "CLS": 0.002433265642383185,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 221718,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/services",
+        "width": 390,
+        "gzip": 162152,
+        "LCP": 108,
+        "CLS": 0.005150311779839479,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 222827,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/projects",
+        "width": 390,
+        "gzip": 162629,
+        "LCP": 72,
+        "CLS": 0.005130969882390337,
+        "INP": 16,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 218007,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/privacy",
+        "width": 390,
+        "gzip": 160973,
+        "LCP": 72,
+        "CLS": 0.0009325354451419793,
+        "INP": 16,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 216361,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/terms",
+        "width": 390,
+        "gzip": 160973,
+        "LCP": 68,
+        "CLS": 0.017817271994695644,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 216229,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/admin/login",
+        "width": 390,
+        "gzip": 154611,
+        "LCP": 72,
+        "CLS": 0,
+        "INP": 16,
+        "requests": 15,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 205398,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      }
+    ],
+    "server": [
+      [
+        "/",
+        232,
+        23,
+        23,
+        29,
+        22,
+        15
+      ],
+      [
+        "/about",
+        17,
+        16,
+        14,
+        12,
+        9,
+        13
+      ],
+      [
+        "/services",
+        14,
+        14,
+        9,
+        11,
+        11,
+        25
+      ],
+      [
+        "/projects",
+        17,
+        11,
+        12,
+        7,
+        9,
+        8
+      ],
+      [
+        "/contact",
+        14,
+        7,
+        9,
+        7,
+        9,
+        7
+      ],
+      [
+        "/privacy",
+        11,
+        7,
+        8,
+        7,
+        9,
+        7
+      ],
+      [
+        "/terms",
+        11,
+        7,
+        8,
+        10,
+        9,
+        6
+      ],
+      [
+        "/admin/login",
+        10,
+        5,
+        6,
+        6,
+        5,
+        7
+      ]
+    ],
+    "lighthouse": [
+      {
+        "score": 100,
+        "largest-contentful-paint": 1359.01,
+        "first-contentful-paint": 1059.01,
+        "total-blocking-time": 5,
+        "cumulative-layout-shift": 0.00002886480701961145,
+        "speed-index": 1059.01,
+        "total-byte-weight": 241552
+      },
+      {
+        "score": 100,
+        "largest-contentful-paint": 1361.5647,
+        "first-contentful-paint": 1061.5647,
+        "total-blocking-time": 9,
+        "cumulative-layout-shift": 0.00002886480701961145,
+        "speed-index": 1061.5647,
+        "total-byte-weight": 241549
+      },
+      {
+        "score": 100,
+        "largest-contentful-paint": 1359.5592,
+        "first-contentful-paint": 1059.5592,
+        "total-blocking-time": 15.5,
+        "cumulative-layout-shift": 0.00002886480701961145,
+        "speed-index": 1059.5592,
+        "total-byte-weight": 241552
+      }
+    ]
+  },
+  "current": {
+    "bundle": 344170,
+    "pages": [
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 162151,
+        "LCP": 116,
+        "CLS": 0.0003611505681818182,
+        "INP": 16,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 248006,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 162151,
+        "LCP": 112,
+        "CLS": 0.0003611505681818182,
+        "INP": 24,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 248001,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 162151,
+        "LCP": 148,
+        "CLS": 0.0003611505681818182,
+        "INP": 24,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 248001,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 1440,
+        "gzip": 162151,
+        "LCP": 140,
+        "CLS": 0.000014566235269360267,
+        "INP": 32,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 248270,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            3077
+          ]
+        ]
+      },
+      {
+        "route": "/contact",
+        "width": 390,
+        "gzip": 166073,
+        "LCP": 116,
+        "CLS": 0.01727530060493484,
+        "INP": 16,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 226508,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/about",
+        "width": 390,
+        "gzip": 163982,
+        "LCP": 108,
+        "CLS": 0.002433265642383185,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 229291,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/services",
+        "width": 390,
+        "gzip": 163505,
+        "LCP": 116,
+        "CLS": 0.005150311779839479,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 229946,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/projects",
+        "width": 390,
+        "gzip": 163982,
+        "LCP": 136,
+        "CLS": 0.005249281081134774,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 224501,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/privacy",
+        "width": 390,
+        "gzip": 162326,
+        "LCP": 84,
+        "CLS": 0.0009325354451419793,
+        "INP": 16,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 222549,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/terms",
+        "width": 390,
+        "gzip": 162326,
+        "LCP": 116,
+        "CLS": 0.017817271994695644,
+        "INP": 16,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 222408,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/admin/login",
+        "width": 390,
+        "gzip": 154632,
+        "LCP": 100,
+        "CLS": 0,
+        "INP": 16,
+        "requests": 15,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 208442,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      }
+    ],
+    "server": [
+      [
+        "/",
+        197,
+        34,
+        27,
+        17,
+        16,
+        13
+      ],
+      [
+        "/about",
+        17,
+        11,
+        13,
+        13,
+        13,
+        9
+      ],
+      [
+        "/services",
+        13,
+        12,
+        13,
+        11,
+        11,
+        10
+      ],
+      [
+        "/projects",
+        11,
+        9,
+        8,
+        10,
+        8,
+        9
+      ],
+      [
+        "/contact",
+        13,
+        9,
+        9,
+        8,
+        9,
+        8
+      ],
+      [
+        "/privacy",
+        10,
+        7,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        "/terms",
+        13,
+        7,
+        8,
+        7,
+        7,
+        7
+      ],
+      [
+        "/admin/login",
+        8,
+        6,
+        5,
+        6,
+        6,
+        5
+      ]
+    ],
+    "lighthouse": [
+      {
+        "score": 100,
+        "largest-contentful-paint": 1433.986,
+        "first-contentful-paint": 1058.986,
+        "total-blocking-time": 14.5,
+        "cumulative-layout-shift": 0,
+        "speed-index": 1058.986,
+        "total-byte-weight": 250317
+      },
+      {
+        "score": 100,
+        "largest-contentful-paint": 1432.8254,
+        "first-contentful-paint": 1057.8254,
+        "total-blocking-time": 19.5,
+        "cumulative-layout-shift": 0,
+        "speed-index": 1057.8254,
+        "total-byte-weight": 250313
+      },
+      {
+        "score": 100,
+        "largest-contentful-paint": 1433.6497,
+        "first-contentful-paint": 1058.6497,
+        "total-blocking-time": 20,
+        "cumulative-layout-shift": 0,
+        "speed-index": 1058.6497,
+        "total-byte-weight": 250314
+      }
+    ]
+  },
+  "release": {
+    "bundle": null,
+    "pages": [
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 162151,
+        "LCP": 128,
+        "CLS": 0.0003611505681818182,
+        "INP": 24,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 248040,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 162151,
+        "LCP": 124,
+        "CLS": 0.0003611505681818182,
+        "INP": 32,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 248046,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 390,
+        "gzip": 162151,
+        "LCP": 136,
+        "CLS": 0.0003611505681818182,
+        "INP": 32,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 248046,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/",
+        "width": 1440,
+        "gzip": 162151,
+        "LCP": 152,
+        "CLS": 0.000014566235269360267,
+        "INP": 48,
+        "requests": 19,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 248304,
+        "media": [
+          [
+            "image/avif",
+            16681
+          ],
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            3077
+          ]
+        ]
+      },
+      {
+        "route": "/contact",
+        "width": 390,
+        "gzip": 166073,
+        "LCP": 104,
+        "CLS": 0.01727530060493484,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 226530,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/about",
+        "width": 390,
+        "gzip": 163982,
+        "LCP": 116,
+        "CLS": 0.002433265642383185,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 229309,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/services",
+        "width": 390,
+        "gzip": 163505,
+        "LCP": 96,
+        "CLS": 0.005150311779839479,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 229964,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/projects",
+        "width": 390,
+        "gzip": 163982,
+        "LCP": 116,
+        "CLS": 0.005249281081134774,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 224518,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/privacy",
+        "width": 390,
+        "gzip": 162326,
+        "LCP": 120,
+        "CLS": 0.0009325354451419793,
+        "INP": 16,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 222566,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/terms",
+        "width": 390,
+        "gzip": 162326,
+        "LCP": 128,
+        "CLS": 0.017817271994695644,
+        "INP": 24,
+        "requests": 18,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 222425,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      },
+      {
+        "route": "/admin/login",
+        "width": 390,
+        "gzip": 154632,
+        "LCP": 68,
+        "CLS": 0,
+        "INP": 16,
+        "requests": 15,
+        "duplicates": 0,
+        "rsc": 0,
+        "bytes": 208457,
+        "media": [
+          [
+            "font/woff2",
+            29580
+          ],
+          [
+            "image/avif",
+            2816
+          ]
+        ]
+      }
+    ],
+    "server": [
+      [
+        "/",
+        250,
+        27,
+        19,
+        17,
+        19,
+        16
+      ],
+      [
+        "/about",
+        20,
+        16,
+        15,
+        14,
+        13,
+        11
+      ],
+      [
+        "/services",
+        17,
+        16,
+        14,
+        13,
+        11,
+        12
+      ],
+      [
+        "/projects",
+        13,
+        9,
+        9,
+        10,
+        12,
+        8
+      ],
+      [
+        "/contact",
+        13,
+        9,
+        10,
+        9,
+        11,
+        10
+      ],
+      [
+        "/privacy",
+        10,
+        8,
+        7,
+        9,
+        10,
+        10
+      ],
+      [
+        "/terms",
+        9,
+        8,
+        7,
+        8,
+        8,
+        9
+      ],
+      [
+        "/admin/login",
+        9,
+        7,
+        6,
+        7,
+        6,
+        6
+      ]
+    ],
+    "lighthouse": [
+      {
+        "score": 100,
+        "largest-contentful-paint": 1434.106,
+        "first-contentful-paint": 1059.106,
+        "total-blocking-time": 13,
+        "cumulative-layout-shift": 0,
+        "speed-index": 1059.106,
+        "total-byte-weight": 250357
+      },
+      {
+        "score": 100,
+        "largest-contentful-paint": 1434.6443,
+        "first-contentful-paint": 1059.6443,
+        "total-blocking-time": 16,
+        "cumulative-layout-shift": 0,
+        "speed-index": 1059.6443,
+        "total-byte-weight": 250351
+      },
+      {
+        "score": 100,
+        "largest-contentful-paint": 1434.7826,
+        "first-contentful-paint": 1059.7826,
+        "total-blocking-time": 24,
+        "cumulative-layout-shift": 0,
+        "speed-index": 1059.7826,
+        "total-byte-weight": 250351
+      }
+    ]
+  }
+}

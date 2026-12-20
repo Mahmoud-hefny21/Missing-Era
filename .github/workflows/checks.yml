@@ -1,0 +1,66 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: isolated
+        ports:
+          - 5432:5432
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 3s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:isolated@localhost:5432/postgres
+      DIRECT_URL: postgresql://postgres:isolated@localhost:5432/postgres
+      NEXT_PUBLIC_SITE_URL: http://localhost:1515
+      AUTH_URL: http://localhost:1515
+      CLOUDINARY_CLOUD_NAME: ${{ vars.CLOUDINARY_CLOUD_NAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: echo "AUTH_SECRET=$(openssl rand -hex 48)" >> "$GITHUB_ENV"
+      - run: echo "MFA_KEY=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
+      - run: npm ci
+      - run: npm audit --audit-level=high
+      - run: npm run db:generate && npm run db:migrate && npm run db:seed
+      - run: npm run lint && npm run typecheck && npm test
+      - name: Require the public Cloudinary brand account name
+        run: test -n "$CLOUDINARY_CLOUD_NAME"
+      - run: npm run build
+      - run: node tests/helpers/secret-check.mjs
+      - run: node tests/helpers/sandbox.mjs init
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          node tests/helpers/sandbox.mjs serve &
+          for i in {1..30}; do curl -fsS http://localhost:1515/admin/login >/dev/null && break || sleep 1; done
+          node tests/helpers/sandbox.mjs verify
+          node tests/helpers/accessibility.mjs
+  codeql:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: javascript-typescript
+      - uses: github/codeql-action/analyze@v4
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,19 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+*.log
+test-results/
+playwright-report/
+coverage/
+.vercel/
+.local/
+# Internal security notes stay local (public repository)
+docs/SECURITY.md
+docs/SECURITY-REVIEW.md
+docs/SECURITY-TESTS.md
+docs/STAGING-SECURITY.md
+docs/RELEASE-READINESS.md
+docs/ADMIN-ACCOUNTS.md

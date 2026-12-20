@@ -1,0 +1,13 @@
+# Architecture
+
+The repository started empty. One Next.js application handles rendering, Auth.js and HTTP routes. No standalone backend or background worker is required.
+
+- src/app owns route groups for marketing, authentication and administration. API handlers call feature operations.
+- src/components contains reusable controls, feedback, layouts and the theme provider. globals.css holds tokens and base rules. Tailwind styles stay with the components and the hero mask uses a CSS module. The supplied Earth asset uses lightweight motion, avoiding a WebGL download.
+- src/features owns each domain’s queries, schemas, mutations and views. Settings validates both content and configuration. Shared permissions are applied at the server boundary. Types come from Prisma, Zod and local component contracts. Small features combine repositories and queries in one server module. The reusable collection uses expandable responsive rows. Authorized server actions apply debounced search, filters and deterministic ordering. Prisma reads up to eleven records for ten visible rows and a next-page indicator. Inquiry email history is fetched in one batch for the visible rows.
+- src/lib/server contains the Prisma singleton, request limits, transactional support infrastructure, signed Cloudinary delivery and Resend. Uploads pass through the server to verify bytes and re-encode before signing. Cloudinary stores public WebP images in missing-era/projects or missing-era/founders. This adapts the direct browser upload sequence to enforce byte validation. The server removes replaced assets after the database write.
+- src/config contains defaults, navigation and metadata. Public pages use dynamic server rendering. Anonymous content, settings, published projects, services and visible founders use a database-scoped five-minute Next data cache with tag expiration on successful admin writes. Private records bypass this cache. See [performance measurements](PERFORMANCE.md). Authenticated areas send noindex headers.
+- prisma contains the initial migration for User, Service, Founder, Project, SiteSetting, Inquiry, ActivityLog and Bucket, approved seed data and bootstrap. Auth.js uses encrypted JWT cookies with database version checks. No adapter tables are needed.
+- tests separates validation, database queries and complete browser workflows. docs contains the release and operations guides.
+
+No folders for unused widgets, WebGL, placeholder photos, Careers or case studies are required.
